@@ -1,0 +1,27 @@
+# Clase 05 - git
+
+## Para crear un repositorio de GIT
+
+```sh
+git init
+```
+
+## Ver en estado estan los archivos y en que area
+
+```sh
+git status
+```
+## Areas del repositorio de GIT
+
+3 Areas
+
+* Working Directory (WD): Directorio de trabajo donde se van a agregando o quitando los archivos durante el desarrollo
+* Staging Area (SA): (Area de control de cambios. Area temporal/intermedia)
+* Local Repo (LR): (Una caja donde voy a ir teniendo todas las fotos que vaya sacando)
+
+## El estado de los archivos
+
+* Untracked: (Archivos que estan en el WD pero GIT no les esta dando seguimiento)
+* unmodified: (archivos que GIT esta siguiendo con respecto al WD, no fueron modificados)
+* modified: Archivos que se encuentran en el repositorio (estan siendo seguidos por GIT) pero difieren con lo que se encuentra actualmente en el WD
+* staged: Archivos que estan en el area temporal/intermedia
