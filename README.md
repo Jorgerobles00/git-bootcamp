@@ -25,3 +25,11 @@ git status
 * unmodified: (archivos que GIT esta siguiendo con respecto al WD, no fueron modificados)
 * modified: Archivos que se encuentran en el repositorio (estan siendo seguidos por GIT) pero difieren con lo que se encuentra actualmente en el WD
 * staged: Archivos que estan en el area temporal/intermedia
+
+# Agrego al area de confirmacion el archivo/archivos
+
+```sh
+git add <nombre-archivo> 
+git add <nombre-archivo> <nombre-archivo> <nombre-archivo> 
+git add . #Agrega todos los archivos.
+```
